@@ -39,6 +39,8 @@ Infrastructure is Terraform in [infra/](infra/): a private S3 bucket, CloudFront
 
 6. Push to `main`, or re-run the CI workflow. The site is at `terraform output -raw site_url`.
 
+The policy pages (`privacy.html`, `terms.html`, `accessibility.html`, `security.html`) are written for dyno.dpinse.com, so rewrite them for your own copy. They show a contact address: add it as a repository secret named `CONTACT_EMAIL` (same page, Secrets tab), or the deploy stops.
+
 The deploy job is skipped until `S3_BUCKET` is set, so CI passes before any of this exists.
 
 ### Custom domain

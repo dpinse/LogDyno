@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="color-scheme" content="light dark" />
+		<meta name="referrer" content="no-referrer" />
+		<meta name="description" content="The accessibility goal for LogDyno, its known limits and how to report a problem." />
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+		<link rel="stylesheet" href="/src/app.css" />
+		<link rel="stylesheet" href="/src/policy.css" />
+		<title>Accessibility · LogDyno</title>
+		<script type="module" src="/src/policy.ts"></script>
+	</head>
+	<body>
+		<header class="bar"><a href="/">LogDyno</a></header>
+		<main class="policy">
+			<h1>Accessibility</h1>
+			<p class="date">In effect since <time datetime="2026-12-29">December 29, 2026</time></p>
+			<h2>The goal</h2>
+			<p>Everyone should be able to use LogDyno, including people who use a keyboard, screen reader or zoom. I build toward the Web Content Accessibility Guidelines (WCAG) 2.2, level AA. Nobody independent has checked LogDyno against it yet.</p>
+			<p>Each run has its own marker shape as well as a color, so you can tell runs apart without seeing color.</p>
+
+			<h2>Known limits</h2>
+			<ul>
+				<li>Charts are drawn as images that a screen reader can't read. "Values as a table" under the main chart gives power and torque as text. The air-fuel ratio and boost charts have no table yet.</li>
+				<li>LogDyno needs JavaScript. These policy pages don't.</li>
+			</ul>
+
+			<h2>Report a problem</h2>
+			<p>Email <a href="mailto:%VITE_CONTACT_EMAIL%">%VITE_CONTACT_EMAIL%</a> with what went wrong and, if you want to share it, the device or assistive tool you use. I aim to reply within a week.</p>
+		</main>
+		<nav class="policies" aria-label="Policies">
+			<a href="/privacy.html">Privacy</a>
+			<a href="/terms.html">Terms</a>
+			<a href="/accessibility.html" aria-current="page">Accessibility</a>
+			<a href="/security.html">Report a security problem</a>
+		</nav>
+	</body>
+</html>

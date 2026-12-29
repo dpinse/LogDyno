@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="color-scheme" content="light dark" />
+		<meta name="referrer" content="no-referrer" />
+		<meta name="description" content="How to report a security problem in LogDyno, the ground rules and what happens next." />
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+		<link rel="stylesheet" href="/src/app.css" />
+		<link rel="stylesheet" href="/src/policy.css" />
+		<title>Report a security problem · LogDyno</title>
+		<script type="module" src="/src/policy.ts"></script>
+	</head>
+	<body>
+		<header class="bar"><a href="/">LogDyno</a></header>
+		<main class="policy">
+			<h1>Report a security problem</h1>
+			<p class="date">In effect since <time datetime="2026-12-29">December 29, 2026</time></p>
+			<h2>Report a problem</h2>
+			<p>If you find a security problem in LogDyno, email <a href="mailto:%VITE_CONTACT_EMAIL%">%VITE_CONTACT_EMAIL%</a>. Include what you did and what happened. If a log or backup file sets it off, attach a small one with nothing private in it.</p>
+
+			<h2>Ground rules</h2>
+			<p>If you act in good faith and stay inside these rules, I won't take legal action against you for the research:</p>
+			<ul>
+				<li>test only dyno.dpinse.com and the LogDyno code, not AWS, GitHub or anyone else's systems</li>
+				<li>no denial of service, heavy automated scanning, spam or social engineering</li>
+				<li>give me a fair chance to fix it before you publish, normally 90 days</li>
+			</ul>
+
+			<h2>What happens next</h2>
+			<p>This is a one-person project, so I aim to reply within a week. I'll tell you whether I can reproduce it and when it's fixed. There is no bug bounty or payment. I'm happy to credit you if you want.</p>
+		</main>
+		<nav class="policies" aria-label="Policies">
+			<a href="/privacy.html">Privacy</a>
+			<a href="/terms.html">Terms</a>
+			<a href="/accessibility.html">Accessibility</a>
+			<a href="/security.html" aria-current="page">Report a security problem</a>
+		</nav>
+	</body>
+</html>

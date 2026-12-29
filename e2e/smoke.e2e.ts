@@ -47,3 +47,16 @@ test('add a vehicle, load a log, see the result', async ({ page }) => {
 	await page.reload();
 	await expect(page.getByRole('button', { name: 'Try an example' })).toBeVisible();
 });
+
+test('policy pages open from the app, keep the theme and forbid network requests', async ({ page }) => {
+	await page.goto('/');
+	await page.getByRole('switch', { name: 'Dark' }).click();
+	const theme = await page.locator('html').getAttribute('data-theme');
+	const links = page.getByRole('navigation', { name: 'Policies' }).getByRole('link');
+	for (const name of await links.allTextContents()) {
+		await links.filter({ hasText: name }).click();
+		await expect(page.locator('main h1')).toContainText(name);
+		await expect(page.locator('html')).toHaveAttribute('data-theme', theme!);
+		expect(await page.evaluate(() => fetch('/favicon.svg').then(() => 'allowed', () => 'blocked'))).toBe('blocked');
+	}
+});
