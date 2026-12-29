@@ -481,6 +481,13 @@
 	</main>
 {/if}
 
+<nav class="policies" aria-label="Policies">
+	<a href="/privacy.html">Privacy</a>
+	<a href="/terms.html">Terms</a>
+	<a href="/accessibility.html">Accessibility</a>
+	<a href="/security.html">Report a security problem</a>
+</nav>
+
 {#if dragging}<div class="drop" aria-hidden="true">Drop logs to load them</div>{/if}
 
 <VehicleDialog bind:open={vehiclesOpen} onadd={(id) => runs.forEach((r) => (r.vehicleId ||= id))} />

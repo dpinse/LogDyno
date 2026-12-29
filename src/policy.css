@@ -1,0 +1,62 @@
+/* Policy pages (privacy, terms, accessibility, security). */
+.bar {
+	display: flex;
+	align-items: center;
+	min-height: 56px;
+	padding: 12px 24px;
+	background: #10151c;
+	border-bottom: 1px solid #27272a;
+}
+.bar a {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 24px;
+	letter-spacing: 0.02em;
+	text-transform: uppercase;
+	text-decoration: none;
+	color: #ffffff;
+}
+.bar a::before {
+	content: '';
+	width: 12px;
+	height: 22px;
+	background: #e4421b;
+	transform: skewX(-12deg);
+}
+.policy {
+	max-width: 640px;
+	margin: 0 auto;
+	padding: 40px 24px;
+	font-size: 14px;
+	line-height: 22px;
+}
+.policy h1 {
+	margin: 0;
+	font-size: 22px;
+	font-weight: 600;
+	line-height: 28px;
+	letter-spacing: -0.02em;
+}
+.policy h2 {
+	margin: 28px 0 4px;
+	font-size: 16px;
+	font-weight: 600;
+	letter-spacing: -0.02em;
+}
+.policy p,
+.policy ul {
+	margin: 0 0 12px;
+}
+.policy ul {
+	padding-left: 20px;
+}
+.policy a {
+	color: inherit;
+	text-underline-offset: 3px;
+}
+.policy .date {
+	color: var(--muted);
+}

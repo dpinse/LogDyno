@@ -8,6 +8,9 @@ import { defineConfig } from 'vitest/config';
 const CSP =
 	"default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'";
 
+// Contact address on the policy pages. The deploy sets the real one, so it is never in the repository.
+process.env.VITE_CONTACT_EMAIL ||= 'contact@example.com';
+
 export default defineConfig({
 	plugins: [
 		svelte(),
@@ -17,5 +20,6 @@ export default defineConfig({
 			transformIndexHtml: () => [{ tag: 'meta', attrs: { 'http-equiv': 'Content-Security-Policy', content: CSP }, injectTo: 'head-prepend' }]
 		}
 	],
+	build: { rolldownOptions: { input: ['index.html', 'privacy.html', 'terms.html', 'accessibility.html', 'security.html'] } },
 	test: { include: ['src/**/*.test.ts'] }
 });
